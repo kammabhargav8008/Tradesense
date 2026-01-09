@@ -1,0 +1,13 @@
+yfinance
+pandas
+numpy
+streamlit
+requests
+seaborn
+matplotlib
+beautifulsoup4
+scikit-learn
+ta
+textblob
+xgboost
+tensorflow
